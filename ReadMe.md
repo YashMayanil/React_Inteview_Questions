@@ -11,7 +11,7 @@ This repository contains React practice projects for interview preparation.
 - Routing
 - Login/Register System
 - Todo
-- Pagination (Implemented material ui for pagination component , Cryptocoin list(fetched api for that))
+- Pagination (Implemented material ui for pagination component , Cryptocoin list(fetched api for coin))
 
 ## How to Run
 
